@@ -1,0 +1,17 @@
+# RUNBOOK — How to use this project
+
+## 1. Safety First
+Always run with `--dry-run` first to preview changes.
+Example:
+`python3 tools/introspection/humane_cannibal.py ~/work --dry-run`
+
+## 2. Reviewing Changes
+Check the report in `~/vertical_local/runs/` after a dry run. The `.json` file contains the detailed plan; the `.md` file is the executive summary.
+
+## 3. Applying Changes
+Only execute if the dry-run report matches your intent:
+`python3 tools/introspection/humane_cannibal.py ~/work --execute`
+
+## 4. Troubleshooting
+- If a graft fails to compile, it is automatically reverted. Check the dry-run manifest for issues.
+- If `ariadne` fails to find files, run `ariadne index` to refresh the cache.

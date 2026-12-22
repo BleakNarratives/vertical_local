@@ -1,5 +1,0 @@
-# MRD — Human-Reliant Tasks
-
-1. **Vault Configuration**: Ensure `~/.config/boardroom/vault.yaml` is populated with active keys before running with `--with-boardroom`.
-2. **Index Maintenance**: Periodically trigger `ariadne index --deep` if the codebase structure changes significantly (e.g., major project imports).
-3. **Archive Cleanup**: Monitor `~/.archive_cannibal/` disk usage; move older archives to external storage if needed.
